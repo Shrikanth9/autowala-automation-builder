@@ -175,8 +175,6 @@ text-transparent bg-linear-to-b from-white to-neutral-600 font-sans font-bold"
               </div>
             </CardBody>
           </CardContainer>
-
-
           <CardContainer className="inter-var ">
             <CardBody
               className="bg-gray-50 relative group/card
@@ -189,14 +187,15 @@ text-transparent bg-linear-to-b from-white to-neutral-600 font-sans font-bold"
                 className="text-xl font-bold text-neutral-600 dark:text-white"
               >
                 Unlimited
-                <h2 className="text-6xl">$49</h2>
+                <h2 className="text-6xl">$29</h2>
               </CardItem>
               <CardItem
                 translateZ="60"
                 className="text-neutral-500 text-sm max-w-sm mt-2
                   dark:text-neutral-300"
               >
-                Get a introduction to our software
+                Get a glimpse of what our software is capable of. Just a heads
+                up {"you'll"} never leave us after this!
                 <ul className="my-4 flex flex-col gap-2">
                   <li className="flex items-center gap-2">
                     <CheckIcon />3 Free automations
